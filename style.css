@@ -1,0 +1,867 @@
+ @font-face {   
+    font-family: 'Pretendard';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/pretendard@1.0/Pretendard-Thin.woff2') format('woff2');
+    font-weight: 100;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'Pretendard';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/pretendard@1.0/Pretendard-Light.woff2') format('woff2');
+    font-weight: 300;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'Pretendard';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/pretendard@1.0/Pretendard-SemiBold.woff2') format('woff2');
+    font-weight: 600;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'Pretendard';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/pretendard@1.0/Pretendard-ExtraBold.woff2') format('woff2');
+    font-weight: 800;
+    font-display: swap;
+}
+*{
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+    text-decoration: none;
+}
+.wrap{
+    width: 100%;
+    margin: 0 auto;
+    position: relative;
+}
+nav{
+    position: sticky;
+    top: 0;
+    z-index: 5;
+}
+nav{
+    width: 100%;
+    height: 8.3vw;
+    padding-right: 13vw;
+    box-sizing: border-box;
+    background: #D9D9D9;
+}
+img{
+    width: 100%;
+    height: auto;
+    display: blockx;
+}
+
+ul{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo1{
+    color: black;
+    font-family: 'Pretendard';
+    font-weight: 800;
+    font-size: 3.8194vw;
+    padding-left: 3.4722vw;
+    padding: 1.9vw 13.8889vw 0 3.4722vw;
+    white-space: nowrap;
+    transition: 1.2;
+}
+li{
+    color: black;
+    font-family: 'Pretendard';
+    font-weight: 300;
+    font-size: 2.2222vw;
+    padding: 2vw 2vw 0 2vw;
+    transition: 0.3s;
+    position: relative;
+    cursor: pointer;
+    display: block;
+}
+li::after{
+    content: "";
+    position: absolute;
+    left: 3.819vw;
+    right: 2.0833vw;
+    bottom: 0vw;
+    height: 0.4vw;
+    background: red;
+    border-radius: 1vw;
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+li:active{
+    font-weight: 800;
+}
+li:hover{
+    font-weight: 800;
+}
+li:hover::after,
+li:active::after{
+    opacity: 1;
+}
+.box{
+    width: 100%;
+    height: auto;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    background-attachment: fixed; 
+    position: relative;
+}
+@keyframes fadeIn{
+    from{
+        opacity: 0;
+    }
+    to{
+        opacity: 1;
+    }
+}
+.title1{
+    position: absolute;
+    color: black;
+    font-family: 'Pretendard';
+    font-size: 15vw;
+    font-weight: 800;
+    top: 4vw;
+    left: 0;
+    padding-left: 6vw;
+    line-height: 1;
+    opacity: 0;
+    animation: fadeIn 2s ease forwards;
+    animation-delay: 0.3s
+}
+.title2{
+    position: absolute;
+    color: black;
+    font-family: 'Pretendard';
+    font-size: 15vw;
+    font-weight: 800;
+    top: 17vw;
+    left: 0;
+    padding-left: 6vw;
+    line-height: 1;
+    opacity: 0;
+    animation: fadeIn 2s ease forwards;
+    animation-delay: 0.5s
+}
+.title2 span{
+    color: red;
+}
+.ts1{
+    position: absolute;
+    color: black;
+    font-family: 'Pretendard';
+    font-size: 3vw;
+    font-weight: 300;
+    top: 38vw;
+    left: 0;
+    padding-left: 6.25vw;
+    line-height: 1;
+    opacity: 0;
+    animation: fadeIn 2s ease forwards;
+    animation-delay: 1.5s;
+}
+.n1{
+    position: absolute;
+    color: black;
+    font-family: 'Pretendard';
+    font-size: 3vw;
+    font-weight: 300;
+    top: 45vw;
+    left: 0;
+    padding-left: 25vw;
+    line-height: 1;
+    opacity: 0;
+    animation: fadeIn 2s ease forwards;
+    animation-delay: 2s;
+}
+.box1{
+    width: 100%;
+    height: 113vw;
+    background-color: white;
+    position: relative;
+}
+.m1{
+    position: absolute;
+    width: 44vw;
+    height: 44vw;
+    object-fit: cover;
+    top: 9.7222vw;
+    left: 6vw;
+}
+.m2{
+    position: absolute;
+    width: 35vw;
+    height: 35vw;
+    object-fit: cover;
+    top: 75vw;
+    right: 0;
+}
+.m3{
+    position: absolute;
+    width: 1.875vw;
+    height: 34.7222vw;
+    object-fit: cover;
+    top: 70vw;
+    left: 9.0278vw;
+}
+.title3{
+    position: absolute;
+    color: red;
+    font-family: 'Pretendard';
+    font-size: 9vw;
+    font-weight: 800;
+    top: 3.5vw;
+    left: 23vw;
+    padding-left: 43vw;
+    line-height: 1;
+}
+.n2{
+    position: absolute;
+    color: black;
+    font-family: 'Pretendard';
+    font-size: 4vw;
+    font-weight: 600;
+    top: 30vw;
+    left: 13.8889vw;
+    padding-left: 38vw;
+    line-height: 1;
+}
+.birth{
+    position: absolute;
+    color: black;
+    font-family: 'Pretendard';
+    font-size: 3.4vw;
+    font-weight: 100;
+    top: 37vw;
+    left: 13.8889vw;
+    padding-left: 38vw;
+    line-height: 1;
+}
+.txt1{
+    position: absolute;
+    color: black;
+    font-family: 'Pretendard';
+    font-size: 2.6vw;
+    font-weight: 300;
+    top: 42vw;
+    left: 13.8889vw;
+    padding-left: 38vw;
+    line-height: 1;
+}
+.hr1{
+    position: absolute;
+    left: 0;
+    top: 57vw;
+    width: 100%;
+    height: 0.1vw;
+    background: black;
+}
+.t1{
+    position: absolute;
+    color: black;
+    font-family: 'Pretendard';
+    font-size: 6vw;
+    font-weight: 600;
+    top: 60vw;
+    left: 0;
+    padding-left: 6.25vw;
+    line-height: 1;
+}
+.y1{
+    position: absolute;
+    color: black;
+    font-family: 'Pretendard';
+    font-size: 2.5vw;
+    font-weight: 300;
+    top: 72vw;
+    left: 7vw;
+    padding-left: 6.25vw;
+    line-height: 1;
+}
+.y1-1{
+    position: absolute;
+    color: black;
+    font-family: 'Pretendard';
+    font-size: 2.5vw;
+    font-weight: 100;
+    top: 72vw;
+    left: 25vw;
+    padding-left: 6.25vw;
+    line-height: 1;
+}
+.y2{
+    position: absolute;
+    color: black;
+    font-family: 'Pretendard';
+    font-size: 2.5vw;
+    font-weight: 300;
+    top: 79vw;
+    left: 7vw;
+    padding-left: 6.25vw;
+    line-height: 1;
+}
+.y2-1{
+    position: absolute;
+    color: black;
+    font-family: 'Pretendard';
+    font-size: 2.5vw;
+    font-weight: 100;
+    top: 79vw;
+    left: 25vw;
+    padding-left: 6.25vw;
+    line-height: 1;
+}
+.y3{
+    position: absolute;
+    color: black;
+    font-family: 'Pretendard';
+    font-size: 2.5vw;
+    font-weight: 300;
+    top: 86vw;
+    left: 7vw;
+    padding-left: 6.25vw;
+    line-height: 1;
+}
+.y3-1{
+    position: absolute;
+    color: black;
+    font-family: 'Pretendard';
+    font-size: 2.5vw;
+    font-weight: 100;
+    top: 86vw;
+    left: 25vw;
+    padding-left: 6.25vw;
+    line-height: 1;
+}
+.y4{
+    position: absolute;
+    color: black;
+    font-family: 'Pretendard';
+    font-size: 2.5vw;
+    font-weight: 300;
+    top: 93.5vw;
+    left: 7vw;
+    padding-left: 6.25vw;
+    line-height: 1;
+}
+.y4-1{
+    position: absolute;
+    color: black;
+    font-family: 'Pretendard';
+    font-size: 2.5vw;
+    font-weight: 100;
+    top: 93.5vw;
+    left: 25vw;
+    padding-left: 6.25vw;
+    line-height: 1;
+}
+.y5{
+    position: absolute;
+    color: black;
+    font-family: 'Pretendard';
+    font-size: 2.5vw;
+    font-weight: 300;
+    top: 100.5vw;
+    left: 7vw;
+    padding-left: 6.25vw;
+    line-height: 1;
+}
+.y5-1{
+    position: absolute;
+    color: black;
+    font-family: 'Pretendard';
+    font-size: 2.5vw;
+    font-weight: 100;
+    top: 100.5vw;
+    left: 25vw;
+    padding-left: 6.25vw;
+    line-height: 1;
+}
+.hr2{
+    position: absolute;
+    left: 0;
+    top: 110vw;
+    width: 100%;
+    height: 0.1vw;
+    background: black;
+}
+.box2{
+    width: 100%;
+    height: 200vw;
+    background-color: white;
+    position: relative;
+}
+.title4{
+    position: absolute;
+    color: black;
+    font-family: 'Pretendard';
+    font-size: 14.5vw;
+    font-weight: 800;
+    top: 0vw;
+    left: 0;
+    padding-left: 3vw;
+    line-height: 1;
+}
+.title5{
+    position: absolute;
+    color: black;
+    font-family: 'Pretendard';
+    font-size: 14.5vw;
+    font-weight: 800;
+    top: 14vw;
+    left: 0;
+    padding-left: 3vw;
+    line-height: 1;
+}
+.t2{
+    position: absolute;
+    color: rgb(112, 112, 112);
+    font-family: 'Pretendard';
+    font-size: 3vw;
+    font-weight: 100;
+    top: 28vw;
+    left: 0;
+    padding-left: 3vw;
+    line-height: 1;
+}
+.hr3{
+    position: absolute;
+    left: 0;
+    top: 35vw;
+    width: 100%;
+    height: 0.1vw;
+    background: black;
+}
+.a1 span{
+    color: red;
+}
+.a1{
+    position: absolute;
+    color: black;
+    font-family: 'Pretendard';
+    font-size: 6vw;
+    font-weight: 600;
+    top: 38vw;
+    left: 0;
+    padding-left: 3vw;
+    line-height: 1;
+}
+.a1-1{
+    position: absolute;
+    color: rgb(112, 112, 112);
+    font-family: 'Pretendard';
+    font-size: 2.5vw;
+    font-weight: 100;
+    top: 45vw;
+    left: 0;
+    padding-left: 10.5vw;
+    line-height: 1;
+}
+.a2 span{
+    color: red;
+}
+.a2{
+    position: absolute;
+    color: black;
+    font-family: 'Pretendard';
+    font-size: 6vw;
+    font-weight: 600;
+    top: 56vw;
+    right: 0;
+    padding-left: 3vw;
+    line-height: 1;
+}
+.a2-1{
+    position: absolute;
+    color: rgb(112, 112, 112);
+    font-family: 'Pretendard';
+    font-size: 2.5vw;
+    font-weight: 100;
+    top: 63vw;
+    right: 0;
+    padding-left: 9.5vw;
+    line-height: 1;
+}
+.a3 span{
+    color: red;
+}
+.a3{
+    position: absolute;
+    color: black;
+    font-family: 'Pretendard';
+    font-size: 6vw;
+    font-weight: 600;
+    top: 79vw;
+    left: 0;
+    padding-left: 3vw;
+    line-height: 1;
+}
+.a3-1{
+    position: absolute;
+    color: rgb(112, 112, 112);
+    font-family: 'Pretendard';
+    font-size: 2.5vw;
+    font-weight: 100;
+    top: 86vw;
+    left: 0;
+    padding-left: 10.5vw;
+    line-height: 1;
+}
+.a4 span{
+    color: red;
+}
+.a4{
+    position: absolute;
+    color: black;
+    font-family: 'Pretendard';
+    font-size: 6vw;
+    font-weight: 600;
+    top: 102vw;
+    right: 0;
+    padding-left: 3vw;
+    line-height: 1;
+}
+.a4-1{
+    position: absolute;
+    color: rgb(112, 112, 112);
+    font-family: 'Pretendard';
+    font-size: 2.5vw;
+    font-weight: 100;
+    top: 109vw;
+    right: 0;
+    padding-left: 9.5vw;
+    line-height: 1;
+}
+.a5 span{
+    color: red;
+}
+.a5{
+    position: absolute;
+    color: black;
+    font-family: 'Pretendard';
+    font-size: 6vw;
+    font-weight: 600;
+    top: 125vw;
+    left: 0;
+    padding-left: 3vw;
+    line-height: 1;
+}
+.a5-1{
+    position: absolute;
+    color: rgb(112, 112, 112);
+    font-family: 'Pretendard';
+    font-size: 2.5vw;
+    font-weight: 100;
+    top: 132vw;
+    left: 0;
+    padding-left: 10.5vw;
+    line-height: 1;
+}
+.a6 span{
+    color: red;
+}
+.a6{
+    position: absolute;
+    color: black;
+    font-family: 'Pretendard';
+    font-size: 6vw;
+    font-weight: 600;
+    top: 148vw;
+    right: 0;
+    padding-left: 3vw;
+    line-height: 1;
+}
+.a6-1{
+    position: absolute;
+    color: rgb(112, 112, 112);
+    font-family: 'Pretendard';
+    font-size: 2.5vw;
+    font-weight: 100;
+    top: 155vw;
+    right: 0;
+    padding-left: 9.5vw;
+    line-height: 1;
+}
+.banner{
+    position: absolute;
+    top: 170vw;
+    left: 0;
+    width: 100%;
+    height: 30vw;
+    background: black;
+}
+.ba1{
+    position: absolute;
+    left: 4vw;
+    top: 179vw;
+    color: white;
+    font-family: 'Pretendard';
+    font-weight: 600;
+    font-size: 5vw;
+    line-height: 1;
+}
+.line{
+    position: relative;
+    left: 65vw;
+    top: 180vw;
+    width: 25vw;
+    height: 2vw;
+    background: red;
+}
+.box3{
+    width: 100%;
+    height: 288vw;
+    background-color: white;
+    position: relative;
+}
+.title6{
+    position: absolute;
+    color: black;
+    font-family: 'Pretendard';
+    font-size: 10vw;
+    font-weight: 800;
+    top: 5vw;
+    right: 10vw;
+    padding-left: 3vw;
+    line-height: 1;
+}
+.line2{
+    position: relative;
+    left: 60vw;
+    top: 7vw;
+    width: 35vw;
+    height: 4vw;
+    background: red;
+}
+.w1{
+    position: absolute;
+    width: 64vw;
+    height: 65vw;
+    top: 0;
+    left: 0;
+}
+.wk1{
+    position: absolute;
+    color: black;
+    font-family: 'Pretendard';
+    font-size: 3vw;
+    font-weight: 600;
+    top: 18vw;
+    right: 0vw;
+    padding-left: 3vw;
+    line-height: 1;
+}
+.wk1-1{
+    position: absolute;
+    color: black;
+    font-family: 'Pretendard';
+    font-size: 2.3vw;
+    font-weight: 100;
+    top: 22vw;
+    right: 0;
+    text-align: right;
+    line-height: 1;
+}
+.line3{
+    position: relative;
+    left: 56vw;
+    top: 27vw;
+    width: 42vw;
+    height: 0.2vw;
+    background: red;
+}
+.w2{
+    position: absolute;
+    width: 27vw;
+    height: 22vw;
+    top: 93vw;
+    left: 14vw;
+}
+.wk2{
+    position: absolute;
+    color: black;
+    font-family: 'Pretendard';
+    font-size: 3vw;
+    font-weight: 600;
+    top: 72vw;
+    left: 3vw;
+    padding-left: 3vw;
+    line-height: 1;
+    text-align: right;
+}
+.wk2-1{
+    position: absolute;
+    color: black;
+    font-family: 'Pretendard';
+    font-size: 2.3vw;
+    font-weight: 100;
+    top: 77vw;
+    left: 1vw;
+    padding-left: 3vw;
+    text-align: right;
+    line-height: 1
+}
+.line4{
+    position: relative;
+    left: 5vw;
+    top: 86vw;
+    width: 46vw;
+    height: 0.2vw;
+    background: red;
+}
+.w3{
+    position: absolute;
+    width: 20vw;
+    height: 47vw;
+    top: 68vw;
+    right: 0;
+}
+.w4{
+    position: absolute;
+    width: 20vw;
+    height: 47vw;
+    top: 68vw;
+    right: 22vw;
+}
+.w5{
+    position: absolute;
+    width: 57vw;
+    height: 38vw;
+    top: 120vw;
+    left: 0;
+}
+.wk3{
+    position: absolute;
+    color: black;
+    font-family: 'Pretendard';
+    font-size: 3vw;
+    font-weight: 600;
+    top: 126vw;
+    right: 0vw;
+    padding-left: 3vw;
+    text-align: right;
+    line-height: 1;
+}
+.wk3-1{
+    position: absolute;
+    color: black;
+    font-family: 'Pretendard';
+    font-size: 2.3vw;
+    font-weight: 100;
+    top: 130vw;
+    right: 0vw;
+    padding-left: 3vw;
+    text-align: right;
+    line-height:1;
+}
+.line5{
+    position: relative;
+    left: 55vw;
+    top: 143vw;
+    width: 42vw;
+    height: 0.2vw;
+    background: red;
+}
+.w6{
+    position: absolute;
+    width: 39vw;
+    height: 27vw;
+    top: 160vw;
+    right: 0;
+}
+.wk4{
+    position: absolute;
+    color: black;
+    font-family: 'Pretendard';
+    font-size: 3vw;
+    font-weight: 600;
+    top: 170vw;
+    left: 14vw;
+    padding-left: 3vw;
+    line-height: 1;
+    text-align: right;
+}
+.wk4-1{
+    position: absolute;
+    color: black;
+    font-family: 'Pretendard';
+    font-size: 2.3vw;
+    font-weight: 100;
+    top: 175vw;
+    left: 4vw;
+    padding-left: 0;
+    text-align: right;
+    line-height: 1
+}
+.line6{
+    position: relative;
+    left: 8vw;
+    top: 187vw;
+    width: 50vw;
+    height: 0.2vw;
+    background: red;
+}
+.w7{
+    position: absolute;
+    width: 39vw;
+    height: 26vw;
+    top: 188vw;
+    right: 0;
+}
+.w8{
+    position: absolute;
+    width: 51vw;
+    height: 50vw;
+    top: 217vw;
+    left: 0;
+}
+.wk5{
+    position: absolute;
+    color: black;
+    font-family: 'Pretendard';
+    font-size: 3vw;
+    font-weight: 600;
+    top: 220vw;
+    right: 0;
+    padding-left: 3vw;
+    line-height: 1;
+}
+.wk5-1{
+    position: absolute;
+    color: black;
+    font-family: 'Pretendard';
+    font-size: 2.3vw;
+    font-weight: 100;
+    top: 225vw;
+    right: 0;
+    padding-left: 3vw;
+    text-align: right;
+    line-height: 1;
+}
+.line7{
+    position: relative;
+    left: 57vw;
+    top: 240vw;
+    width: 42vw;
+    height: 0.2vw;
+    background: red;
+}
+.banner2{
+    position: absolute;
+    top: 270vw;
+    left: 0;
+    width: 100%;
+    height: 18vw;
+    background: black;
+}
+.ba2{
+    position: absolute;
+    left: 27vw;
+    top: 277vw;
+    color: white;
+    font-family: 'Pretendard';
+    font-weight: 100;
+    font-size: 2vw;
+    line-height: 1;
+}
